@@ -1,0 +1,34 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="deployment-londri-web" name="Deployment Web Aplikasi Londri">
+    <mxGraphModel dx="1184" dy="729" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontColor=#111827;" value="&lt;b&gt;DEPLOYMENT DIAGRAM&lt;/b&gt;&lt;br&gt;&lt;b style=&quot;white-space: normal; color: rgb(23, 32, 51); font-size: 27px;&quot;&gt;Aplikasi Manajemen Laundry&lt;/b&gt;&amp;nbsp;&lt;span style=&quot;color: rgb(7, 3, 19);&quot;&gt;&lt;b&gt;Berbasis Web&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="65" width="540" x="330" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="client" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=1;fillColor=#DCEBFA;strokeColor=#3674AA;strokeWidth=2;fontColor=#172033;fontSize=13;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;&lt;b&gt;Perangkat Pengguna&lt;/b&gt;&lt;hr&gt;&lt;b&gt;&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;Web Browser&lt;br&gt;&lt;br&gt;&lt;b&gt;Pengguna:&lt;/b&gt;&lt;br&gt;- Pelanggan&lt;br&gt;- Petugas/Admin&lt;br&gt;&lt;br&gt;&lt;b&gt;Fungsi:&lt;/b&gt;&lt;br&gt;- Login / daftar&lt;br&gt;- Kelola pesanan&lt;br&gt;- Lihat status&lt;br&gt;- Pembayaran" vertex="1">
+          <mxGeometry height="300" width="270" x="40" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="internet" parent="1" style="shape=cloud;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#6B7280;strokeWidth=1.5;fontColor=#172033;fontSize=13;align=center;verticalAlign=middle;" value="&lt;b&gt;Internet / Jaringan&lt;/b&gt;&lt;br&gt;Permintaan dan respons HTTP/HTTPS" vertex="1">
+          <mxGeometry height="100" width="175" x="385" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="webserver" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=1;fillColor=#DDF5DE;strokeColor=#39904C;strokeWidth=2;fontColor=#172033;fontSize=13;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;&lt;b&gt;Web Server&lt;/b&gt;&lt;hr&gt;&lt;b&gt;&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;Apache&lt;br&gt;PHP Runtime&lt;br&gt;&lt;br&gt;&lt;b&gt;&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;Aplikasi Londri berbasis web&lt;br&gt;&lt;br&gt;Modul:&lt;br&gt;- Pelanggan&lt;br&gt;- Pesanan &amp;amp; Detail Pesanan&lt;br&gt;- Layanan&lt;br&gt;- Pembayaran&lt;br&gt;- Petugas" vertex="1">
+          <mxGeometry height="350" width="300" x="640" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="dbserver" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=1;fillColor=#FFF0C9;strokeColor=#A9841A;strokeWidth=2;fontColor=#172033;fontSize=13;align=left;verticalAlign=middle;spacing=10;" value="&lt;b&gt;&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;&lt;b&gt;Database Server&lt;/b&gt;&lt;hr&gt;&lt;b&gt;&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;MySQL / MariaDB&lt;br&gt;&lt;br&gt;&lt;b&gt;&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;/b&gt;&lt;br&gt;Database: db_londri&lt;br&gt;&lt;br&gt;Tabel:&lt;br&gt;- pelanggan&lt;br&gt;- pesanan&lt;br&gt;- detail_pesanan&lt;br&gt;- layanan&lt;br&gt;- pembayaran&lt;br&gt;- petugas" vertex="1">
+          <mxGeometry height="260" width="200" x="980" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="clientnet" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#374151;strokeWidth=1.8;endArrow=classic;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="internet" value="Akses browser">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="netweb" edge="1" parent="1" source="internet" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#374151;strokeWidth=1.8;endArrow=classic;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="webserver" value="HTTP / HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="webdb" edge="1" parent="1" source="webserver" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#374151;strokeWidth=1.8;endArrow=classic;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;" target="dbserver" value="SQL / MySQL">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
