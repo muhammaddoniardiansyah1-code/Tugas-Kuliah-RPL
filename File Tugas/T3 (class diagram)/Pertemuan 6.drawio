@@ -1,0 +1,90 @@
+<mxfile host="Electron" agent="ChatGPT" pages="2">
+  <diagram id="class" name="Class Diagram">
+    <mxGraphModel dx="1288" dy="1513" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;fontColor=#111111;" value="Class Diagram&lt;br&gt;&lt;b style=&quot;color: rgb(23, 32, 51); font-size: 27px; white-space: normal;&quot;&gt;Aplikasi Manajemen Laundry&lt;/b&gt;" vertex="1">
+          <mxGeometry height="72" width="480" x="440" as="geometry" />
+        </mxCell>
+        <mxCell id="pel" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#3674AA;strokeWidth=1.5;fontColor=#111111;fontSize=14;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;Pelanggan&lt;/b&gt;&lt;hr&gt;- id_pelanggan : String&lt;br&gt;- nama : String&lt;br&gt;- no_telp : String&lt;br&gt;- alamat : String&lt;hr&gt;+ daftar() : void&lt;br&gt;+ login() : boolean&lt;br&gt;+ lihatRiwayat() : void&lt;br&gt;+ tambahPesanan() : void" vertex="1">
+          <mxGeometry height="260" width="250" x="20" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="pes" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF5DE;strokeColor=#39904C;strokeWidth=1.5;fontColor=#111111;fontSize=14;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;Pesanan&lt;/b&gt;&lt;hr&gt;- id_pesanan : String&lt;br&gt;- tanggal : Date&lt;br&gt;- status : String&lt;br&gt;- total_harga : double&lt;hr&gt;+ tambahDetail() : void&lt;br&gt;+ hitungTotal() : double&lt;br&gt;+ ubahStatus() : void&lt;br&gt;+ lihatDetail() : void" vertex="1">
+          <mxGeometry height="260" width="230" x="400" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="det" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0C9;strokeColor=#A9841A;strokeWidth=1.5;fontColor=#111111;fontSize=14;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;DetailPesanan&lt;/b&gt;&lt;hr&gt;- id_detail : String&lt;br&gt;- jumlah : int&lt;br&gt;- harga : double&lt;br&gt;- subtotal : double&lt;hr&gt;+ hitungSubtotal() : double&lt;br&gt;+ getLayanan() : Layanan" vertex="1">
+          <mxGeometry height="230" width="215" x="730" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="lay" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE0FA;strokeColor=#8155B0;strokeWidth=1.5;fontColor=#111111;fontSize=14;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;Layanan&lt;/b&gt;&lt;hr&gt;- id_layanan : String&lt;br&gt;- nama_layanan : String&lt;br&gt;- harga : double&lt;br&gt;- estimasi_waktu : int&lt;hr&gt;+ getHarga() : double&lt;br&gt;+ getEstimasi() : int" vertex="1">
+          <mxGeometry height="230" width="215" x="1045" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="bay" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE0E3;strokeColor=#B64C59;strokeWidth=1.5;fontColor=#111111;fontSize=14;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;Pembayaran&lt;/b&gt;&lt;hr&gt;- id_pembayaran : String&lt;br&gt;- metode : String&lt;br&gt;- jumlah : double&lt;br&gt;- tanggal_bayar : Date&lt;br&gt;- status : String&lt;hr&gt;+ prosesPembayaran() : void&lt;br&gt;+ cetakStruk() : void" vertex="1">
+          <mxGeometry height="220" width="260" x="350" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="pet" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F5F7;strokeColor=#258894;strokeWidth=1.5;fontColor=#111111;fontSize=14;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;Petugas&lt;/b&gt;&lt;hr&gt;- id_petugas : String&lt;br&gt;- nama : String&lt;br&gt;- username : String&lt;br&gt;- password : String&lt;hr&gt;+ login() : boolean&lt;br&gt;+ kelolaPesanan() : void&lt;br&gt;+ updateStatus() : void" vertex="1">
+          <mxGeometry height="220" width="255" x="720" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="pel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#202020;strokeWidth=1.4;endArrow=none;startArrow=none;fontSize=12;labelBackgroundColor=#FFFFFF;" target="pes" value="membuat&lt;br&gt;1                    0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="pes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#202020;strokeWidth=1.4;endArrow=none;startArrow=none;fontSize=12;labelBackgroundColor=#FFFFFF;" target="det" value="memiliki&lt;br&gt;1                    1..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="det" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#202020;strokeWidth=1.4;endArrow=none;startArrow=none;fontSize=12;labelBackgroundColor=#FFFFFF;" target="lay" value="menggunakan&lt;br&gt;*                    1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="pes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#202020;strokeWidth=1.4;endArrow=none;startArrow=none;fontSize=12;labelBackgroundColor=#FFFFFF;" target="bay" value="dibayar dengan&lt;br&gt;1                    0..1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="det" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#202020;strokeWidth=1.4;endArrow=none;startArrow=none;fontSize=12;labelBackgroundColor=#FFFFFF;" target="pet" value="diproses oleh&lt;br&gt;1..*                    1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="object" name="Object Diagram">
+    <mxGraphModel dx="1272" dy="1503" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;fontColor=#111111;" value="Object Diagram&lt;br&gt;&lt;b style=&quot;color: rgb(23, 32, 51); font-size: 27px; white-space: normal;&quot;&gt;Aplikasi Manajemen Laundry&lt;/b&gt;" vertex="1">
+          <mxGeometry height="65" width="430" x="430" as="geometry" />
+        </mxCell>
+        <mxCell id="pel" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#3674AA;strokeWidth=1.5;fontColor=#111111;fontSize=13;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;:Pelanggan&lt;/b&gt;&lt;hr&gt;- id_pelanggan = P001&lt;br&gt;- nama = Andi Pratama&lt;br&gt;- no_telp = 081234567890&lt;br&gt;- alamat = Jl. Melati No. 10" vertex="1">
+          <mxGeometry height="140" width="230" x="25" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="pes" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF5DE;strokeColor=#39904C;strokeWidth=1.5;fontColor=#111111;fontSize=13;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;:Pesanan&lt;/b&gt;&lt;hr&gt;- id_pesanan = PS001&lt;br&gt;- tanggal = 2026-10-24&lt;br&gt;- status = Diproses&lt;br&gt;- total_harga = 45000" vertex="1">
+          <mxGeometry height="140" width="230" x="385" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="det" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0C9;strokeColor=#A9841A;strokeWidth=1.5;fontColor=#111111;fontSize=13;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;:DetailPesanan&lt;/b&gt;&lt;hr&gt;- id_detail = D001&lt;br&gt;- jumlah = 2&lt;br&gt;- harga = 15000&lt;br&gt;- subtotal = 30000" vertex="1">
+          <mxGeometry height="140" width="205" x="720" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="lay" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE0FA;strokeColor=#8155B0;strokeWidth=1.5;fontColor=#111111;fontSize=13;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;:Layanan&lt;/b&gt;&lt;hr&gt;- id_layanan = L001&lt;br&gt;- nama_layanan = Cuci Kering&lt;br&gt;- harga = 15000&lt;br&gt;- estimasi_waktu = 2 hari" vertex="1">
+          <mxGeometry height="140" width="220" x="1030" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="bay" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE0E3;strokeColor=#B64C59;strokeWidth=1.5;fontColor=#111111;fontSize=13;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;:Pembayaran&lt;/b&gt;&lt;hr&gt;- id_pembayaran = PB001&lt;br&gt;- metode = Transfer&lt;br&gt;- jumlah = 45000&lt;br&gt;- tanggal_bayar = 2026-10-24&lt;br&gt;- status = Lunas" vertex="1">
+          <mxGeometry height="155" width="250" x="370" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="pet" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9F5F7;strokeColor=#258894;strokeWidth=1.5;fontColor=#111111;fontSize=13;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;:Petugas&lt;/b&gt;&lt;hr&gt;- id_petugas = T001&lt;br&gt;- nama = Budi Santoso&lt;br&gt;- username = budi&lt;br&gt;- password = ******" vertex="1">
+          <mxGeometry height="130" width="230" x="720" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="pel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#202020;strokeWidth=1.4;endArrow=none;startArrow=none;fontSize=12;labelBackgroundColor=#FFFFFF;" target="pes" value="membuat&lt;br&gt;1                    0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="pes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#202020;strokeWidth=1.4;endArrow=none;startArrow=none;fontSize=12;labelBackgroundColor=#FFFFFF;" target="det" value="memiliki&lt;br&gt;1                    1..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="det" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#202020;strokeWidth=1.4;endArrow=none;startArrow=none;fontSize=12;labelBackgroundColor=#FFFFFF;" target="lay" value="menggunakan&lt;br&gt;*                    1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="pes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#202020;strokeWidth=1.4;endArrow=none;startArrow=none;fontSize=12;labelBackgroundColor=#FFFFFF;" target="bay" value="dibayar dengan&lt;br&gt;1                    0..1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="det" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#202020;strokeWidth=1.4;endArrow=none;startArrow=none;fontSize=12;labelBackgroundColor=#FFFFFF;" target="pet" value="diproses oleh&lt;br&gt;1..*                    1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
