@@ -1,0 +1,169 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="laundry-usecase" name="Use Case Laundry">
+    <mxGraphModel dx="1635" dy="1006" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#1f2937;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="890" width="1190" x="190" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=27;fontStyle=1;fontColor=#172033;" value="USE CASE DIAGRAM&lt;br&gt;&lt;b&gt;Aplikasi Manajemen Laundry&lt;/b&gt;" vertex="1">
+          <mxGeometry height="62" width="710" x="430" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="customer" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#111827;fontSize=16;fontStyle=1;" value="Pelanggan" vertex="1">
+          <mxGeometry height="115" width="90" x="45" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#111827;fontSize=16;fontStyle=1;" value="Petugas" vertex="1">
+          <mxGeometry height="115" width="90" x="1430" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#111827;fontSize=16;fontStyle=1;" value="Pemilik" vertex="1">
+          <mxGeometry height="115" width="90" x="1430" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="register" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Mendaftar&lt;br&gt;Pelanggan" vertex="1">
+          <mxGeometry height="62" width="190" x="250" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="viewcust" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Melihat Data&lt;br&gt;Pelanggan" vertex="1">
+          <mxGeometry height="62" width="190" x="250" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="transaction" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Membuat Transaksi&lt;br&gt;Laundry" vertex="1">
+          <mxGeometry height="68" width="205" x="250" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="status" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Melihat Status&lt;br&gt;Cucian" vertex="1">
+          <mxGeometry height="62" width="190" x="250" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="history" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Melihat Riwayat&lt;br&gt;Transaksi" vertex="1">
+          <mxGeometry height="62" width="195" x="250" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="notif" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Menerima Notifikasi&lt;br&gt;(WhatsApp / Struk)" vertex="1">
+          <mxGeometry height="65" width="210" x="250" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="clothes" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Mengisi Data&lt;br&gt;Pakaian" vertex="1">
+          <mxGeometry height="62" width="190" x="520" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="service" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Memilih Jenis&lt;br&gt;Layanan" vertex="1">
+          <mxGeometry height="62" width="190" x="520" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Melakukan&lt;br&gt;Pembayaran" vertex="1">
+          <mxGeometry height="62" width="190" x="520" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="statuschange" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Mengubah Status&lt;br&gt;Cucian" vertex="1">
+          <mxGeometry height="62" width="190" x="520" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="reportviewcustomer" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Melihat Laporan&lt;br&gt;Transaksi" vertex="1">
+          <mxGeometry height="62" width="190" x="520" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="login" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Login" vertex="1">
+          <mxGeometry height="58" width="180" x="890" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="managecust" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Mengelola Data&lt;br&gt;Pelanggan" vertex="1">
+          <mxGeometry height="62" width="195" x="890" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="manageservice" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Mengelola Data&lt;br&gt;Layanan" vertex="1">
+          <mxGeometry height="62" width="195" x="890" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="record" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Mencatat Transaksi&lt;br&gt;Laundry" vertex="1">
+          <mxGeometry height="62" width="205" x="890" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="calc" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Menghitung&lt;br&gt;Total Biaya" vertex="1">
+          <mxGeometry height="62" width="185" x="1160" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="staffstatus" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Mengubah Status&lt;br&gt;Cucian" vertex="1">
+          <mxGeometry height="62" width="195" x="890" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="receipt" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Mencetak Struk&lt;br&gt;Pembayaran" vertex="1">
+          <mxGeometry height="62" width="195" x="890" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="report" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Membuat Laporan&lt;br&gt;Transaksi" vertex="1">
+          <mxGeometry height="62" width="185" x="1160" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="reportview" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Melihat Laporan&lt;br&gt;Transaksi" vertex="1">
+          <mxGeometry height="62" width="195" x="890" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="printreport" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Mencetak Laporan" vertex="1">
+          <mxGeometry height="62" width="185" x="1160" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="ownercust" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Melihat Data Pelanggan" vertex="1">
+          <mxGeometry height="58" width="205" x="890" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="income" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Melihat Pendapatan" vertex="1">
+          <mxGeometry height="58" width="205" x="890" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="ownerservice" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8ff;strokeColor=#4f81bd;strokeWidth=1.5;fontSize=14;fontColor=#172033;" value="Mengelola Data Layanan" vertex="1">
+          <mxGeometry height="58" width="205" x="890" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="ca0" edge="1" parent="1" source="customer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="register" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ca1" edge="1" parent="1" source="customer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="viewcust" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ca2" edge="1" parent="1" source="customer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="transaction" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ca3" edge="1" parent="1" source="customer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="status" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ca4" edge="1" parent="1" source="customer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="history" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ca5" edge="1" parent="1" source="customer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="notif" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa0" edge="1" parent="1" source="staff" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="login" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa1" edge="1" parent="1" source="staff" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="managecust" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa2" edge="1" parent="1" source="staff" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="manageservice" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa3" edge="1" parent="1" source="staff" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="record" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa4" edge="1" parent="1" source="staff" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="staffstatus" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa5" edge="1" parent="1" source="staff" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="receipt" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oa0" edge="1" parent="1" source="owner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="reportview" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oa1" edge="1" parent="1" source="owner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="ownercust" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oa2" edge="1" parent="1" source="owner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="income" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oa3" edge="1" parent="1" source="owner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.4;endArrow=none;startArrow=none;" target="ownerservice" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc1" edge="1" parent="1" source="transaction" style="dashed=1;dashPattern=6 4;endArrow=block;endFill=0;html=1;strokeColor=#555555;strokeWidth=1.4;fontSize=12;labelBackgroundColor=#ffffff;" target="clothes" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc2" edge="1" parent="1" source="transaction" style="dashed=1;dashPattern=6 4;endArrow=block;endFill=0;html=1;strokeColor=#555555;strokeWidth=1.4;fontSize=12;labelBackgroundColor=#ffffff;" target="service" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc3" edge="1" parent="1" source="transaction" style="dashed=1;dashPattern=6 4;endArrow=block;endFill=0;html=1;strokeColor=#555555;strokeWidth=1.4;fontSize=12;labelBackgroundColor=#ffffff;" target="payment" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext1" edge="1" parent="1" source="statuschange" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;html=1;strokeColor=#555555;strokeWidth=1.4;fontSize=12;labelBackgroundColor=#ffffff;" target="status" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc4" edge="1" parent="1" source="history" style="dashed=1;dashPattern=6 4;endArrow=block;endFill=0;html=1;strokeColor=#555555;strokeWidth=1.4;fontSize=12;labelBackgroundColor=#ffffff;" target="reportviewcustomer" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc5" edge="1" parent="1" source="record" style="dashed=1;dashPattern=6 4;endArrow=block;endFill=0;html=1;strokeColor=#555555;strokeWidth=1.4;fontSize=12;labelBackgroundColor=#ffffff;" target="calc" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc6" edge="1" parent="1" source="receipt" style="dashed=1;dashPattern=6 4;endArrow=block;endFill=0;html=1;strokeColor=#555555;strokeWidth=1.4;fontSize=12;labelBackgroundColor=#ffffff;" target="report" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc7" edge="1" parent="1" source="reportview" style="dashed=1;dashPattern=6 4;endArrow=block;endFill=0;html=1;strokeColor=#555555;strokeWidth=1.4;fontSize=12;labelBackgroundColor=#ffffff;" target="printreport" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
