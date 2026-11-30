@@ -1,0 +1,99 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="laundry-state-machine" name="State Machine Laundry">
+    <mxGraphModel dx="1585" dy="975" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=32;fontStyle=1;fontColor=#4B25D8;" value="STATE MACHINE DIAGRAM LAUNDRY" vertex="1">
+          <mxGeometry height="55" width="900" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="line" parent="1" style="shape=rectangle;html=1;fillColor=#B7C4D8;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="1545" x="25" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="38" width="38" x="40" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="receive" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9FE3F7;strokeColor=#000000;strokeWidth=2;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=5;" value="Penerimaan&#xa;Pesanan" vertex="1">
+          <mxGeometry height="74" width="150" x="285" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="record" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9FE3F7;strokeColor=#000000;strokeWidth=2;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=5;" value="Pencatatan" vertex="1">
+          <mxGeometry height="74" width="145" x="585" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="paymentwait" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9FE3F7;strokeColor=#000000;strokeWidth=2;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=5;" value="Menunggu&#xa;Pembayaran" vertex="1">
+          <mxGeometry height="74" width="160" x="865" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="wash" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9FE3F7;strokeColor=#000000;strokeWidth=2;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=5;" value="Proses&#xa;Pencucian" vertex="1">
+          <mxGeometry height="74" width="145" x="1135" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="dry" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9FE3F7;strokeColor=#000000;strokeWidth=2;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=5;" value="Pengeringan" vertex="1">
+          <mxGeometry height="74" width="165" x="1390" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="reject" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9FE3F7;strokeColor=#000000;strokeWidth=2;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=5;" value="Pembayaran&#xa;Ditolak" vertex="1">
+          <mxGeometry height="74" width="165" x="895" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="iron" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9FE3F7;strokeColor=#000000;strokeWidth=2;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=5;" value="Penyetrikaan" vertex="1">
+          <mxGeometry height="74" width="180" x="1375" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="pack" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9FE3F7;strokeColor=#000000;strokeWidth=2;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=5;" value="Pengemasan" vertex="1">
+          <mxGeometry height="74" width="185" x="1370" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="ready" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9FE3F7;strokeColor=#000000;strokeWidth=2;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=5;" value="Siap Diambil" vertex="1">
+          <mxGeometry height="65" width="170" x="645" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="handed" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9FE3F7;strokeColor=#000000;strokeWidth=2;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;spacing=5;" value="Diserahkan" vertex="1">
+          <mxGeometry height="65" width="170" x="645" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="endouter" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="54" width="54" x="703" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="endinner" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="716" y="723" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="receive" value="pelanggan menyerahkan&#xa;pakaian">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="receive" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="record" value="data pelanggan dan&#xa;berat dicatat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="record" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="paymentwait" value="biaya laundry&#xa;dihitung">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="paymentwait" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="wash" value="pembayaran&#xa;dikonfirmasi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="wash" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="dry" value="pakaian selesai&#xa;dicuci">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="dry" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="iron" value="pakaian kering">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="iron" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="pack" value="pakaian selesai&#xa;disetrika">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="pack" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="ready" value="pesanan selesai">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="ready" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="handed" value="pelanggan mengambil pakaian">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="handed" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="endouter" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="paymentwait" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="reject" value="[pembayaran gagal]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="reject" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;fontSize=14;" target="paymentwait" value="pelanggan melakukan&#xa;pembayaran ulang">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="880" y="352" />
+              <mxPoint x="880" y="235" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="endlabel" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=15;" value="pesanan ditutup" vertex="1">
+          <mxGeometry height="30" width="180" x="770" y="720" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
